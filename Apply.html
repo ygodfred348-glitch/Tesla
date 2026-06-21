@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering Application</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:#fff;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    margin:40px auto;
+    background:#222;
+    padding:30px;
+    border-radius:10px;
+}
+
+h1{
+    color:#e82127;
+    text-align:center;
+}
+
+.notice{
+    background:#333;
+    border-left:4px solid #e82127;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    background:#e82127;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#c81d23;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Engineering Application</h1>
+
+ 
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="Phone number">
+
+<label>Country</label>
+<input type="text" placeholder="Country">
+
+<label>Engineering Position</label>
+<select required>
+<option value="">Select Position</option>
+<option>Software Engineer</option>
+<option>Mechanical Engineer</option>
+<option>Electrical Engineer</option>
+<option>Manufacturing Engineer</option>
+</select>
+
+<label>Years of Experience</label>
+<input type="number" min="0">
+
+ 
+<input type="file">
+
+<label>Tell us about yourself</label>
+<textarea rows="5"></textarea>
+ <button> <a href="Sucess.html" class="button">Submit Application</a> </button>
+ 
+</form>
+
+</div>
+
+</body>
+</html>
